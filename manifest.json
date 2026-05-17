@@ -3,7 +3,7 @@
   "software": {
     "name": "PixelSync",
     "version": "1.0.0",
-    "url": "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v1.0.0/PixelSync-Setup-1.0.0-windows-x64.exe",
+    "url": "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/1.0.0/PixelSync_HYPER.exe",
     "notes": "PixelSync desktop app update"
   },
   "firmwares": [
@@ -13,7 +13,7 @@
       "chip": "esp8266",
       "baud": 2000000,
       "address": "0x00000",
-      "url": "https://raw.githubusercontent.com/pixelparadisebangladesh-pixel/PixelSync/main/firmware/pixelsync-esp8266.bin"
+      "url": "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/1.0.0/WLED_Hyper.bin"
     }
   ]
 }
