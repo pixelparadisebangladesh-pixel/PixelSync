@@ -1,0 +1,13 @@
+{
+    "schema":  1,
+    "updatedAt":  "2026-11-29T12:13:21Z",
+    "notifications":  [
+                          {
+                              "id":  "notif-20261129-181320",
+                              "title":  "test",
+                              "message":  "test message",
+                              "level":  "test announcement",
+                              "date":  "2026-11-29"
+                          }
+                      ]
+}
