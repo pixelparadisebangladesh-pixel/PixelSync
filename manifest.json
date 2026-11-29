@@ -2,14 +2,14 @@
     "schema":  2,
     "software":  {
                      "name":  "PixelSync",
-                     "version":  "1.1.0",
-                     "version_code":  7,
+                     "version":  "2.0.0",
+                     "version_code":  11,
                      "channel":  "stable",
                      "releaseDate":  "2026-11-29",
                      "mandatory":  false,
-                     "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v1.1.0-b7/PixelSync_Setup.exe",
-                     "notes":  "test",
-                     "sha256":  "2a7a651dba7a43a50d2b8ebe94e20e678ee17b2a3c909bff07ebeeff1fd7db72"
+                     "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v2.0.0-b11/PixelSync_Setup.exe",
+                     "notes":  "PixelSync 2.0: 1024-bin FFT Music Sync (Spectrum \u0026 Twin Peaks), GPU mipmap DXGI capture, 12-bit CIE Lab + spatial dithering color accuracy, WLED Adalight freeze fix, 5-attempt reconnect cap, Sync All Instances, and 5-min tray notifications with sound.",
+                     "sha256":  "d9da7f4250ad3991e47bc0963351f58286c1109cadc93d8ca3a4509eef004559"
                  },
     "firmwares":  [
                       {
@@ -20,7 +20,7 @@
                           "baud":  2000000,
                           "address":  "0x00000",
                           "sha256":  "1f6f3849243de13c276d0c5c6a97513d071f768fa86ea4e86e5889c10e78dade",
-                          "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v1.1.0-b7/WLED_Hyper.bin"
+                          "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v2.0.0-b11/WLED_Hyper.bin"
                       }
                   ],
     "notifications":  [
