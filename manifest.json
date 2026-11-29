@@ -2,14 +2,14 @@
     "schema":  2,
     "software":  {
                      "name":  "PixelSync",
-                     "version":  "2.0.1",
-                     "version_code":  12,
+                     "version":  "2.0.2",
+                     "version_code":  13,
                      "channel":  "stable",
                      "releaseDate":  "2026-11-29",
                      "mandatory":  false,
-                     "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v2.0.1-b12/PixelSync_Setup.exe",
-                     "notes":  "Minor bug fix: updated About page with direct WhatsApp support (wa.me/+8801686667505), removed Privacy Policy link, and polished updater UI.",
-                     "sha256":  "7efe1537a3d9ce294840987274e283694ed3e306d4a7366c294cfdd275f093a4"
+                     "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v2.0.2-b13/PixelSync_Setup.exe",
+                     "notes":  "Added automatic 5-minute background software update checks alongside 5-minute notification refresh (including while minimized to tray).",
+                     "sha256":  "08a9ffe2a92358d220cf4e8ea74a0bd5cb3681232ca5cff385ca3aa22a3c4145"
                  },
     "firmwares":  [
                       {
@@ -20,7 +20,7 @@
                           "baud":  2000000,
                           "address":  "0x00000",
                           "sha256":  "1f6f3849243de13c276d0c5c6a97513d071f768fa86ea4e86e5889c10e78dade",
-                          "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v2.0.1-b12/WLED_Hyper.bin"
+                          "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v2.0.2-b13/WLED_Hyper.bin"
                       }
                   ],
     "notifications":  [
