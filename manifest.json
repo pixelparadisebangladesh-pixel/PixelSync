@@ -1,19 +1,29 @@
 {
-  "schema": 1,
-  "software": {
-    "name": "PixelSync",
-    "version": "1.0.0",
-    "url": "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/1.0.0/PixelSync_Setup.exe",
-    "notes": "PixelSync desktop app update"
-  },
-  "firmwares": [
-    {
-      "name": "PixelSync ESP8266 Firmware",
-      "version": "1.0.0",
-      "chip": "esp8266",
-      "baud": 2000000,
-      "address": "0x00000",
-      "url": "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/1.0.0/WLED_Hyper.bin"
-    }
-  ]
+    "schema":  2,
+    "software":  {
+                     "name":  "PixelSync",
+                     "version":  "1.1.0",
+                     "version_code":  7,
+                     "channel":  "stable",
+                     "releaseDate":  "2026-11-29",
+                     "mandatory":  false,
+                     "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v1.1.0-b7/PixelSync_Setup.exe",
+                     "notes":  "test",
+                     "sha256":  "2a7a651dba7a43a50d2b8ebe94e20e678ee17b2a3c909bff07ebeeff1fd7db72"
+                 },
+    "firmwares":  [
+                      {
+                          "name":  "PixelSync ESP8266 Firmware",
+                          "version":  "1.0.0",
+                          "version_code":  1,
+                          "chip":  "esp8266",
+                          "baud":  2000000,
+                          "address":  "0x00000",
+                          "sha256":  "1f6f3849243de13c276d0c5c6a97513d071f768fa86ea4e86e5889c10e78dade",
+                          "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v1.1.0-b7/WLED_Hyper.bin"
+                      }
+                  ],
+    "notifications":  [
+
+                      ]
 }
