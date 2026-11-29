@@ -2,14 +2,14 @@
     "schema":  2,
     "software":  {
                      "name":  "PixelSync",
-                     "version":  "2.0.2",
-                     "version_code":  13,
+                     "version":  "3.0.0",
+                     "version_code":  14,
                      "channel":  "stable",
                      "releaseDate":  "2026-11-29",
                      "mandatory":  false,
-                     "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v2.0.2-b13/PixelSync_Setup.exe",
-                     "notes":  "Added automatic 5-minute background software update checks alongside 5-minute notification refresh (including while minimized to tray).",
-                     "sha256":  "08a9ffe2a92358d220cf4e8ea74a0bd5cb3681232ca5cff385ca3aa22a3c4145"
+                     "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v3.0.0-b14/PixelSync_Setup.exe",
+                     "notes":  "First Stable Release (v3.0.0): GPU Mipmap DXGI Screen Sync \u0026 12-bit CIE Lab Color Calibration. Prismatik 1024-bin FFT Music Sync (Spectrum \u0026 Twin Peaks), MK75 Keyboard \u0026 Multi-Instance Sync. Device Repair \u0026 Flasher, Transparent Glass UI, and 5-min Auto Updates \u0026 Tray Alerts.",
+                     "sha256":  "47f09b5c4b9df0062179dda8a15a2532cc2888cf19e68b072599b838c9f4bf26"
                  },
     "firmwares":  [
                       {
@@ -20,7 +20,7 @@
                           "baud":  2000000,
                           "address":  "0x00000",
                           "sha256":  "1f6f3849243de13c276d0c5c6a97513d071f768fa86ea4e86e5889c10e78dade",
-                          "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v2.0.2-b13/WLED_Hyper.bin"
+                          "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v3.0.0-b14/WLED_Hyper.bin"
                       }
                   ],
     "notifications":  [
