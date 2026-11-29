@@ -1,0 +1,3 @@
+2a7a651dba7a43a50d2b8ebe94e20e678ee17b2a3c909bff07ebeeff1fd7db72  PixelSync_Setup.exe
+1f6f3849243de13c276d0c5c6a97513d071f768fa86ea4e86e5889c10e78dade  WLED_Hyper.bin
+d2be22dbc822f1594fb9440e085c8a678ad8a9fe27f3b4e367871a894b5f762a  manifest.json
