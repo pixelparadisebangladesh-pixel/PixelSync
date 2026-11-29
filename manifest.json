@@ -8,8 +8,8 @@
                      "releaseDate":  "2026-11-29",
                      "mandatory":  false,
                      "url":  "https://github.com/pixelparadisebangladesh-pixel/PixelSync/releases/download/v2.0.0-b11/PixelSync_Setup.exe",
-                     "notes":  "PixelSync 2.0: 1024-bin FFT Music Sync (Spectrum \u0026 Twin Peaks), GPU mipmap DXGI capture, 12-bit CIE Lab + spatial dithering color accuracy, WLED Adalight freeze fix, 5-attempt reconnect cap, Sync All Instances, and 5-min tray notifications with sound.",
-                     "sha256":  "d9da7f4250ad3991e47bc0963351f58286c1109cadc93d8ca3a4509eef004559"
+                     "notes":  "Prismatik 1024-bin FFT Music Sync (Spectrum \u0026 Twin Peaks) with balanced sensitivity. GPU mipmap DXGI screen capture \u0026 12-bit CIE Lab dithering color pipeline. WLED Adalight freeze fix, 5-attempt reconnect cap, Sync All Instances \u0026 5-min tray notifications.",
+                     "sha256":  "ff7a2552eac3fe5adc8a44cfdbfd6d806dd1c73f896291875ff972114ace6190"
                  },
     "firmwares":  [
                       {
